@@ -41,14 +41,3 @@ A console-based **Student Record Management System** implemented in **C++** usin
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-- A C++ compiler supporting standard C++ headers (`g++`, MSVC, or Clang).
-
-### Compile & Run
-
-1. **Clone the repository:**
-   ```bash
-   git clone <your-repository-url>
-   cd <your-project-folder>
