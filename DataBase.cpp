@@ -10,7 +10,7 @@ struct Student
     char name[100];
     float CGPA;
 };
-class FHB_DataBase
+class Arnain_DataBase
 {
     bool findRecord(int rollno)
     {
@@ -44,7 +44,7 @@ class FHB_DataBase
     }
 
 public:
-    void addToFDB()
+    void addToADB()
     {
         Student s;
         cin.ignore();
@@ -242,7 +242,7 @@ public:
         }
     }
 
-    void displayFDB()
+    void displayADB()
     {
         fstream fs("studentDB.txt", ios::in);
         Student s;
@@ -304,7 +304,7 @@ public:
 
                 updateRecord();
                 break;
-            case 5:
+            case 5: // Displaying all Records
                 displayFDB();
                 break;
             }
@@ -315,7 +315,7 @@ public:
 
 int main()
 {
-    FHB_DataBase FDB;
-    FDB.DataBase();
+    Arnain_DataBase ADB;
+    ADB.DataBase();
     return 0;
 }
